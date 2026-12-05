@@ -4,6 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Building+Scalable+Backend+Systems;Engineering+Reliable+APIs;Exploring+AI+%26+LLM+Applications;Turning+Ideas+Into+Production+Software" />
 
+<br/>
+
+<a href="https://kushagrapandey.in" target="_blank">
+  <img src="https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-2563EB?style=for-the-badge&logoColor=white" />
+</a>
+
+
 </div>
 
 ---
